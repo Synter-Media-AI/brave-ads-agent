@@ -36,7 +36,7 @@ Companions: [carbon-ads-agent](https://github.com/Synter-Media-AI/carbon-ads-age
 
 ### Amp / Cursor / VS Code (Copilot)
 
-1. **Get a free API key** at [syntermedia.ai/developer](https://syntermedia.ai/developer)
+1. **Get a free API key** at [synterai.com/developer](https://synterai.com/developer)
 2. **Set the key:**
    ```bash
    export SYNTER_API_KEY=syn_your_key_here
@@ -64,7 +64,7 @@ Copy `claude_desktop_config.json` to your Claude config directory and replace th
 | **Performance** | "Pull Brave Ads spend, CTR, and conversions" |
 | **Delivery QA** | "Validate my Brave Ads campaign structure for delivery issues" |
 
-Hosted **Synter MCP** (`@synterai/mcp-server` / https://mcp.syntermedia.ai). Connect at [syntermedia.ai/credentials](https://syntermedia.ai/credentials). Not a first-party Brave Ads API client.
+Hosted **Synter MCP** (`@synterai/mcp-server` / https://mcp.synterai.com). Connect at [synterai.com/credentials](https://synterai.com/credentials). Not a first-party Brave Ads API client.
 
 ---
 
@@ -112,4 +112,4 @@ No. This kit is for advertisers planning Brave Ads through Synter.
 
 MIT — see [LICENSE](LICENSE) for details.
 
-Built by [Synter](https://syntermedia.ai) · [Get API Key](https://syntermedia.ai/developer) · [Documentation](https://syntermedia.ai/docs)
+Built by [Synter](https://synterai.com) · [Get API Key](https://synterai.com/developer) · [Documentation](https://synterai.com/docs)
